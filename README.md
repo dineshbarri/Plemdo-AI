@@ -22,3 +22,5 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 - 💡 Suggest Features - Share your ideas for improvement
 - 🔧 Submit PRs - Code improvements and new features
 - 📚 Improve Docs - Better documentation and examples
+
+---

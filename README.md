@@ -2,7 +2,6 @@
 
 <div align="center">
 
-# 🏖️ **Plemdo AI - Conversational Business Intelligence Engine**
 Transform WhatsApp conversations into strategic business insights with **AI-powered automation**, **data visualization**, and **executive PDF reports** – all built on **n8n**.
 
 [![n8n](https://img.shields.io/badge/n8n-Automation-FF6C5C?style=for-the-badge&logo=n8n)]()

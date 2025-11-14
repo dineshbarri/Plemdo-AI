@@ -183,7 +183,7 @@ n8n start
 ### 3. Configure Google Oauth 
  - Follow the steps from below client_setup_guide
 
- <p align="center"> <a href="https://plemdo-ai-dineshbarri.netlify.app/" target="_blank" rel="noopener noreferrer"> <img src="https://img.shields.io/badge/_Launch_Interactive_Setup_Guide-6366f1?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Setup Guide"> </a> </p>
+ <p align="center"> <a href="https://plemdoai-dataanalysis-dineshbarri.netlify.app/" target="_blank" rel="noopener noreferrer"> <img src="https://img.shields.io/badge/_Launch_Interactive_Setup_Guide-6366f1?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Setup Guide"> </a> </p>
 
 
 ### 4. Configure Gemini API
@@ -195,7 +195,7 @@ n8n start
 ### 5. Whatsapp oauth Setup 🔐
 
   For complete setup instructions and detailed documentation, please refer to:
-📖 <p align="center"> <a href="https://plemdo-ai-dineshbarri.netlify.app/" target="_blank" rel="noopener noreferrer"> <img src="https://img.shields.io/badge/🧩_Launch_Whatsapp_Setup_Guide-6366f1?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Setup Guide"> </a> </p>
+📖 <p align="center"> <a href="https://plemdoai-dataanalysis-dineshbarri.netlify.app/" target="_blank" rel="noopener noreferrer"> <img src="https://img.shields.io/badge/🧩_Launch_Whatsapp_Setup_Guide-6366f1?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Setup Guide"> </a> </p>
 
 
 #### 📹 Sample Video Guide

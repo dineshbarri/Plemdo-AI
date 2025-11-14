@@ -36,7 +36,7 @@ All within one **seamless automation pipeline**.
 <p align="center">
   <img src="assets/workflow_preview.png"  width=" 600 " alt="AI Video Creation Pipeline">
 	<br>
-  <em>End-to-End </em>
+  <em> "From WhatsApp Message to Boardroom Report: The Plemdo AI Architecture </em>
 </p>
 
 </div>
@@ -90,29 +90,79 @@ Plemdo-Ai-Enterprise-Analytics/
 
 ---
 
+## 📋 Prerequisites
+
+- Node.js 16+ installed
+- WhatsApp Business API access
+- Facebook Developer Account
+- Google Cloud account  
+- n8n installed globally
+
+## ⚙️ Setup Instructions
+
+### 1. Clone Repository
+
+``` 
+    git clone https://github.com/dineshbarri/Plemdo-AI-Enterprise-Analytics.git
+    cd Plemdo-AI-Enterprise-Analytics
+```
+
+### 2. Install n8n Globally
+
+```bash
+npm install n8n -g
+n8n start
+```
+
+### 3. Configure Google Oauth 
+ - Follow the steps from below client_setup_guide
+
+ <p align="center"> <a href="https://plemdo-ai-dineshbarri.netlify.app/" target="_blank" rel="noopener noreferrer"> <img src="https://img.shields.io/badge/🚀_Launch_Interactive_Setup_Guide-6366f1?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Setup Guide"> </a> </p>
 
 
+### 4. Configure Gemini API
 
-## ⚙️ Setup Guide
+- **Get API Key:** [Google AI Studio](https://aistudio.google.com/)
+- **Add Credential:** n8n → "Google Gemini" 
+-  **Recommended Models:** Gemini 1.5 Pro or 1.5 Flash
 
+### 5. Whatsapp oauth Setup 🔐
 
-
-
-
-
-
-
-
-
+  For complete setup instructions and detailed documentation, please refer to:
+📖 <p align="center"> <a href="https://plemdo-ai-dineshbarri.netlify.app/" target="_blank" rel="noopener noreferrer"> <img src="https://img.shields.io/badge/🚀_Launch_Interactive_Setup_Guide-6366f1?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Setup Guide"> </a> </p>
 
 
-
-
-### 1️⃣ WhatsApp OAuth Setup
-
-#### 📹 Visual Guide
+#### 📹 Sample Video Guide
 [![WhatsApp Setup Tutorial](https://img.shields.io/badge/WATCH_TUTORIAL-YouTube-red?style=flat&logo=youtube)](https://www.youtube.com/watch?v=DU2hwUsMBBM)
 
+> **Credits**: Tutorial video by [YouTube Creator](https://www.youtube.com/watch?v=DU2hwUsMBBM)
+
+### 6. **Add WhatsApp Credentials in n8n**
+
+Open n8n →  
+**Settings → Credentials → WhatsApp Cloud API**
+
+Fill in:
+
+| Field | Value |
+|-------|--------|
+| Access Token | Your long-lived token |
+| Sender Phone Number ID | From API setup |
+| Base URL | https://graph.facebook.com/v19.0 |
+
+Save.
+
+### 7. **Connect to Plemdo AI Workflow**
+
+1. Open:  
+   `workflows/plemdo-ai-conversational-analytics.json`
+2. Import workflow into n8n
+3. Replace any placeholder credentials:
+   - Google Sheets
+   - Google Drive
+   - WhatsApp Cloud  
+   - Email sender  
+4. Activate workflow
 
 
 
@@ -160,7 +210,7 @@ Plemdo-Ai-Enterprise-Analytics/
 
 ---
 
-# 📊 Performance Metrics
+## 📊 Performance Metrics
 
 | Metric | Value |
 |--------|-------|
@@ -202,3 +252,14 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 - 📚 Improve Docs - Better documentation and examples
 
 ---
+## 📞 Support Resources
+
+### Official Documentation
+- [WhatsApp Business API Docs](https://developers.facebook.com/docs/whatsapp/)
+- [n8n WhatsApp Integration](https://docs.n8n.io/integrations/credential-creds/whatsapp/)
+- [Facebook Business Verification](https://www.facebook.com/business/help/2058515294227817)
+
+### Community Support
+- [n8n Community Forum](https://community.n8n.io/)
+- [Facebook Developer Community](https://developers.facebook.com/community/)
+- [WhatsApp Business API Group](https://www.facebook.com/groups/whatsappapi/)

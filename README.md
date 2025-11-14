@@ -203,7 +203,7 @@ n8n start
 
 > **Credits**: Tutorial video by [YouTube Creator](https://www.youtube.com/watch?v=DU2hwUsMBBM)
 
-### 6. **Add WhatsApp Credentials in n8n**
+### 6. **Add WhatsApp Credentials in n8n*
 
 Open n8n →  
 **Settings → Credentials → WhatsApp Cloud API**
@@ -218,7 +218,17 @@ Fill in:
 
 Save.
 
-### 7. **Connect to Plemdo AI Workflow**
+### 7 PDF Generator API 
+
+For complete setup instructions and detailed documentation, please refer to:
+📖 <p align="center"> <a href="https://plemdoai-dataanalysis-dineshbarri.netlify.app/" target="_blank" rel="noopener noreferrer"> <img src="https://img.shields.io/badge/🧩 PDF_Generator_API_Guide-6366f1?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Setup Guide"> </a> </p>
+
+
+
+
+
+
+### 8. **Connect to Plemdo AI Workflow**
 
 1. Open:  
    `workflows/plemdo-ai-conversational-analytics.json`

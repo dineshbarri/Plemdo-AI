@@ -51,14 +51,14 @@
    - 'whatsapp_business_messaging'
    - 'whatsapp_business_management'
 
-```yaml
+
 Note: This token doesn't expire and should be stored securely.
 
 
 
-# WhatsApp Business API Integration Guide
+## WhatsApp Business API Integration Guide
 
-## Step 4: Retrieve Essential IDs
+### Step 4: Retrieve Essential IDs
 **Location:** WhatsApp → API Setup
 
 | Field | Example | Description |
@@ -71,7 +71,7 @@ Note: This token doesn't expire and should be stored securely.
 
 ---
 
-## Step 5: Configure Webhooks
+### Step 5: Configure Webhooks
 
 ### Step 5.1 — Access Webhook Settings
 **Navigate to:** WhatsApp → Configuration → Webhooks  
@@ -118,9 +118,9 @@ n8n → Settings → Credentials → WhatsApp Cloud API
 
 
 
-# 🔧 Configuration Guide
+## 🔧 Configuration Guide
 
-## Credentials Summary
+### Credentials Summary
 
 | Component | Source |
 |-----------|--------|
@@ -130,10 +130,11 @@ n8n → Settings → Credentials → WhatsApp Cloud API
 | Business Phone Number | API Setup Page |
 | Webhook Verify Token | Custom secure string |
 
-## Troubleshooting
+### Troubleshooting
 
 | Issue | Solution |
 |-------|----------|
 | Token Issues | Regenerate system user token |
 | Webhook Failures | Verify URL and token consistency |
+
 | Message Delivery | Check phone number status and permissions |

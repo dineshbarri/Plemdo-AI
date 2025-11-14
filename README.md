@@ -51,6 +51,72 @@ All within one **seamless automation pipeline**.
 
 ---
 
+##  🖼️ Workflow Demo
+
+![Workflow Overview](assets/workflow-demo.png)
+
+</div>
+
+**🧭 Workflow Path:**
+WhatsApp Trigger → Conversation Router → AI Analysis → Data Processing → Visualization Engine → PDF Generation → Email Delivery → Analytics Tracking
+
+
+
+---
+
+## 🎥 Execution  Demo:
+
+<div align = "center">
+	
+### ⚡ 240-Second Transformation: WhatsApp → PDF Intelligence Report
+
+[![Plemdo AI Demo Video](https://img.shields.io/badge/🎬_Watch_Full_Demo-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/WvKYhbIxQYE)
+
+<br>
+
+
+</div>
+
+---
+
+<div align = "center">
+	
+### 📧 Automated Report Delivery
+
+<img src="assets/gmail_response.gif" width="600"
+style="border-radius:14px;border:3px solid #0EA5E9;
+box-shadow:0 10px 28px rgba(14,165,233,0.35);
+margin:15px 0;">
+
+<p align="center" style="font-size:14px;color:#4B5563;">
+📬 <strong>Professional Email Delivery</strong> - Client receives comprehensive PDF report directly in their inbox<br>
+🎨 <strong>Branded Executive Template</strong> with analytics dashboard and strategic recommendations<br>
+</p>
+
+</div>
+
+---
+<div align = "center">
+
+### 📱 WhatsApp Intelligence Delivery
+
+<img src="assets/send_final_response.png" width="600"
+style="border-radius:14px;border:3px solid #25D366;
+box-shadow:0 10px 28px rgba(37,211,102,0.35);
+margin:15px 0;">
+
+<p align="center" style="font-size:14px;color:#4B5563;">
+🤖 The <strong>Final Response Generator</strong> delivers strategic insights directly to WhatsApp after comprehensive AI analysis.<br>
+📊 Provides executive summary, key metrics, and PDF delivery confirmation - all within the conversation flow.
+</p>
+
+</div>
+
+
+---
+
+
+
 ## 🧩 Key Components
 
 | Component | Description |
